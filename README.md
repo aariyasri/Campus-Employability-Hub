@@ -36,11 +36,7 @@ Campus-Employability-Hub/
 3. Refer to the frontend and backend folders for their setup instructions.
 4. Configure the required environment variables before running the application.
 
-## Original Project Credit
 
-Original repository: https://github.com/Abirami-R06/Campus-Employability-Hub
-
-This repository is based on the original project. Please refer to its original licence and attribution terms.
 
 ## Conclusion
 
